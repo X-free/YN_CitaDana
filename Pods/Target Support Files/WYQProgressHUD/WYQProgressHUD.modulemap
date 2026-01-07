@@ -1,0 +1,6 @@
+framework module WYQProgressHUD {
+  umbrella header "WYQProgressHUD-umbrella.h"
+
+  export *
+  module * { export * }
+}

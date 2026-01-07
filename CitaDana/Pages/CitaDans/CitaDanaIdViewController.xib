@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24128" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="CitaDanaIdViewController">
+            <connections>
+                <outlet property="citaContent" destination="ZsO-GQ-P2a" id="DKO-Pc-Ngl"/>
+                <outlet property="citaInfo" destination="gyl-AU-hbu" id="9k1-ma-tOW"/>
+                <outlet property="citaNext" destination="vCF-f6-dUz" id="v1t-ts-d1c"/>
+                <outlet property="citaScrollView" destination="keB-Ec-n37" id="0G8-ER-T05"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="7AV-zn-sar">
+                    <rect key="frame" x="0.0" y="0.0" width="393" height="447"/>
+                    <subviews>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="citainfo1" translatesAutoresizingMaskIntoConstraints="NO" id="gyl-AU-hbu">
+                            <rect key="frame" x="12" y="135.33333333333334" width="369" height="95.666666666666657"/>
+                            <constraints>
+                                <constraint firstAttribute="width" secondItem="gyl-AU-hbu" secondAttribute="height" multiplier="351:91" id="5Yn-Lk-KbK"/>
+                            </constraints>
+                        </imageView>
+                    </subviews>
+                    <color key="backgroundColor" red="1" green="0.76078431372549016" blue="0.10196078431372549" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    <constraints>
+                        <constraint firstItem="gyl-AU-hbu" firstAttribute="leading" secondItem="7AV-zn-sar" secondAttribute="leading" constant="12" id="2Yj-Zh-T4f"/>
+                        <constraint firstAttribute="height" constant="447" id="Kzm-Te-4fB"/>
+                        <constraint firstAttribute="trailing" secondItem="gyl-AU-hbu" secondAttribute="trailing" constant="12" id="g6T-w7-uRD"/>
+                    </constraints>
+                </view>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ZsO-GQ-P2a">
+                    <rect key="frame" x="0.0" y="246" width="393" height="606"/>
+                    <subviews>
+                        <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" showsHorizontalScrollIndicator="NO" showsVerticalScrollIndicator="NO" translatesAutoresizingMaskIntoConstraints="NO" id="keB-Ec-n37">
+                            <rect key="frame" x="12" y="14" width="369" height="459"/>
+                        </scrollView>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="vCF-f6-dUz">
+                            <rect key="frame" x="45" y="484" width="303" height="47"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="47" id="7VQ-o5-ura"/>
+                                <constraint firstAttribute="width" constant="303" id="E62-sL-EDg"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" weight="medium" pointSize="16"/>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" title="Next" backgroundImage="citacustacc">
+                                <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </state>
+                            <connections>
+                                <action selector="citaNextDanaTap:" destination="-1" eventType="touchUpInside" id="uFh-Q7-fCb"/>
+                            </connections>
+                        </button>
+                    </subviews>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <constraints>
+                        <constraint firstItem="keB-Ec-n37" firstAttribute="top" secondItem="ZsO-GQ-P2a" secondAttribute="top" constant="14" id="MCZ-JX-uPs"/>
+                        <constraint firstItem="keB-Ec-n37" firstAttribute="leading" secondItem="ZsO-GQ-P2a" secondAttribute="leading" constant="12" id="UA3-PQ-cdv"/>
+                        <constraint firstAttribute="trailing" secondItem="keB-Ec-n37" secondAttribute="trailing" constant="12" id="gnj-ac-NnK"/>
+                    </constraints>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                            <integer key="value" value="20"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="Q5M-cg-NOt"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="ZsO-GQ-P2a" firstAttribute="leading" secondItem="Q5M-cg-NOt" secondAttribute="leading" id="7V8-y9-0NZ"/>
+                <constraint firstAttribute="bottom" secondItem="ZsO-GQ-P2a" secondAttribute="bottom" id="7uc-WQ-VGX"/>
+                <constraint firstItem="Q5M-cg-NOt" firstAttribute="bottom" secondItem="vCF-f6-dUz" secondAttribute="bottom" constant="7" id="EPL-rk-gL6"/>
+                <constraint firstItem="Q5M-cg-NOt" firstAttribute="bottom" secondItem="keB-Ec-n37" secondAttribute="bottom" constant="65" id="JS2-UL-iq3"/>
+                <constraint firstItem="ZsO-GQ-P2a" firstAttribute="top" secondItem="Q5M-cg-NOt" secondAttribute="top" constant="128" id="Jxe-iH-038"/>
+                <constraint firstItem="vCF-f6-dUz" firstAttribute="centerX" secondItem="Q5M-cg-NOt" secondAttribute="centerX" id="SMf-2h-9pi"/>
+                <constraint firstItem="7AV-zn-sar" firstAttribute="trailing" secondItem="Q5M-cg-NOt" secondAttribute="trailing" id="YWm-pc-s54"/>
+                <constraint firstItem="ZsO-GQ-P2a" firstAttribute="trailing" secondItem="Q5M-cg-NOt" secondAttribute="trailing" id="Yo1-9q-0g3"/>
+                <constraint firstItem="7AV-zn-sar" firstAttribute="top" secondItem="i5M-Pr-FkT" secondAttribute="top" id="g3w-V6-m2o"/>
+                <constraint firstItem="ZsO-GQ-P2a" firstAttribute="top" secondItem="gyl-AU-hbu" secondAttribute="bottom" constant="15" id="iMp-AL-udd"/>
+                <constraint firstItem="7AV-zn-sar" firstAttribute="leading" secondItem="Q5M-cg-NOt" secondAttribute="leading" id="nAR-HH-BmA"/>
+            </constraints>
+            <point key="canvasLocation" x="43.511450381679388" y="19.718309859154932"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="citacustacc" width="303" height="47"/>
+        <image name="citainfo1" width="351" height="91"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

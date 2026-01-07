@@ -1,0 +1,15 @@
+${PODS_ROOT}/Target Support Files/Pods-CitaDana/Pods-CitaDana-frameworks.sh
+${BUILT_PRODUCTS_DIR}/AFNetworking/AFNetworking.framework
+${BUILT_PRODUCTS_DIR}/FWPopupViewOC/FWPopupViewOC.framework
+${BUILT_PRODUCTS_DIR}/GKPageScrollView/GKPageScrollView.framework
+${BUILT_PRODUCTS_DIR}/GKPageSmoothView/GKPageSmoothView.framework
+${BUILT_PRODUCTS_DIR}/IQKeyboardManager/IQKeyboardManager.framework
+${BUILT_PRODUCTS_DIR}/KeychainAccess/KeychainAccess.framework
+${BUILT_PRODUCTS_DIR}/Masonry/Masonry.framework
+${BUILT_PRODUCTS_DIR}/SDWebImage/SDWebImage.framework
+${BUILT_PRODUCTS_DIR}/SSZipArchive/SSZipArchive.framework
+${BUILT_PRODUCTS_DIR}/SVPullToRefresh/SVPullToRefresh.framework
+${BUILT_PRODUCTS_DIR}/WYQProgressHUD/WYQProgressHUD.framework
+${PODS_XCFRAMEWORKS_BUILD_DIR}/FBAEMKit/FBAEMKit.framework/FBAEMKit
+${PODS_XCFRAMEWORKS_BUILD_DIR}/FBSDKCoreKit/FBSDKCoreKit.framework/FBSDKCoreKit
+${PODS_XCFRAMEWORKS_BUILD_DIR}/FBSDKCoreKit_Basics/FBSDKCoreKit_Basics.framework/FBSDKCoreKit_Basics

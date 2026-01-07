@@ -1,0 +1,98 @@
+PODS:
+  - AFNetworking (4.0.1):
+    - AFNetworking/NSURLSession (= 4.0.1)
+    - AFNetworking/Reachability (= 4.0.1)
+    - AFNetworking/Security (= 4.0.1)
+    - AFNetworking/Serialization (= 4.0.1)
+    - AFNetworking/UIKit (= 4.0.1)
+  - AFNetworking/NSURLSession (4.0.1):
+    - AFNetworking/Reachability
+    - AFNetworking/Security
+    - AFNetworking/Serialization
+  - AFNetworking/Reachability (4.0.1)
+  - AFNetworking/Security (4.0.1)
+  - AFNetworking/Serialization (4.0.1)
+  - AFNetworking/UIKit (4.0.1):
+    - AFNetworking/NSURLSession
+  - FBAEMKit (18.0.1):
+    - FBSDKCoreKit_Basics (= 18.0.1)
+  - FBSDKCoreKit (18.0.1):
+    - FBAEMKit (= 18.0.1)
+    - FBSDKCoreKit_Basics (= 18.0.1)
+  - FBSDKCoreKit_Basics (18.0.1)
+  - FWPopupViewOC (3.1.0):
+    - Masonry
+  - GKPageScrollView (2.0.0):
+    - GKPageScrollView/Objc (= 2.0.0)
+  - GKPageScrollView/Objc (2.0.0)
+  - GKPageSmoothView (2.0.0):
+    - GKPageSmoothView/Objc (= 2.0.0)
+  - GKPageSmoothView/Objc (2.0.0)
+  - IQKeyboardManager (6.5.19)
+  - KeychainAccess (4.2.2)
+  - Masonry (1.1.0)
+  - SDWebImage (5.20.1):
+    - SDWebImage/Core (= 5.20.1)
+  - SDWebImage/Core (5.20.1)
+  - SSZipArchive (2.4.3)
+  - SVPullToRefresh (0.4.1)
+  - WYQProgressHUD (1.0.2)
+
+DEPENDENCIES:
+  - AFNetworking (from `https://github.com/crasowas/AFNetworking.git`)
+  - FBSDKCoreKit (~> 18.0.0)
+  - FWPopupViewOC
+  - GKPageScrollView
+  - GKPageSmoothView
+  - IQKeyboardManager (~> 6.5.19)
+  - KeychainAccess
+  - Masonry
+  - SDWebImage (~> 5.20.1)
+  - SSZipArchive
+  - SVPullToRefresh
+  - WYQProgressHUD (~> 1.0.2)
+
+SPEC REPOS:
+  trunk:
+    - FBAEMKit
+    - FBSDKCoreKit
+    - FBSDKCoreKit_Basics
+    - FWPopupViewOC
+    - GKPageScrollView
+    - GKPageSmoothView
+    - IQKeyboardManager
+    - KeychainAccess
+    - Masonry
+    - SDWebImage
+    - SSZipArchive
+    - SVPullToRefresh
+    - WYQProgressHUD
+
+EXTERNAL SOURCES:
+  AFNetworking:
+    :git: https://github.com/crasowas/AFNetworking.git
+
+CHECKOUT OPTIONS:
+  AFNetworking:
+    :commit: cad86a0bd363f4c65086193addbb004d2c0a7718
+    :git: https://github.com/crasowas/AFNetworking.git
+
+SPEC CHECKSUMS:
+  AFNetworking: 1e49f114ce59e7156e35761e03e1087f386689e2
+  FBAEMKit: b2ed182002dbcb65d5a60059c9693d322186cd00
+  FBSDKCoreKit: 7f96852f2539bdb88ba8d47e5ab4ae70a6f8d691
+  FBSDKCoreKit_Basics: 22d4c1a509ded4e45116f3bb167a14907550f62e
+  FWPopupViewOC: 116094e33ba1f492e60c262a095a9ae6bfd0c715
+  GKPageScrollView: 90f5f69dd0457aeb3b20e098d4c0dbac5832090a
+  GKPageSmoothView: 4076b14f34912628692762ee1c68d70f40c5ddb0
+  IQKeyboardManager: c8665b3396bd0b79402b4c573eac345a31c7d485
+  KeychainAccess: c0c4f7f38f6fc7bbe58f5702e25f7bd2f65abf51
+  Masonry: 678fab65091a9290e40e2832a55e7ab731aad201
+  SDWebImage: 33d0f23bddeb5d209ae959153883247be6703713
+  SSZipArchive: fe6a26b2a54d5a0890f2567b5cc6de5caa600aef
+  SVPullToRefresh: ba2e718695a43253d8bea6852d2960097dc15d8c
+  WYQProgressHUD: dbc28505a4570085779f212d46618a9e675ba196
+
+PODFILE CHECKSUM: aead685d4dcc138b1cc9619563f7f1430023e17e
+
+COCOAPODS: 1.15.2

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24128" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24063"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="CitaGuidePageView">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="nj2-nr-CKN">
+                    <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                </imageView>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="B9u-6x-Lo8">
+                    <rect key="frame" x="266" y="716" width="115" height="46"/>
+                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                    <state key="normal" backgroundImage="startpage"/>
+                    <connections>
+                        <action selector="citaNextPage:" destination="iN0-l3-epB" eventType="touchUpInside" id="lNa-Br-tgg"/>
+                    </connections>
+                </button>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="nj2-nr-CKN" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" id="30L-xF-NIU"/>
+                <constraint firstAttribute="bottom" secondItem="nj2-nr-CKN" secondAttribute="bottom" id="AOw-ab-Cgq"/>
+                <constraint firstItem="nj2-nr-CKN" firstAttribute="trailing" secondItem="vUN-kp-3ea" secondAttribute="trailing" id="Dvi-aX-xI3"/>
+                <constraint firstItem="B9u-6x-Lo8" firstAttribute="trailing" secondItem="nj2-nr-CKN" secondAttribute="trailing" constant="-12" id="Nbg-3J-5aL"/>
+                <constraint firstItem="B9u-6x-Lo8" firstAttribute="bottom" secondItem="vUN-kp-3ea" secondAttribute="bottom" constant="-22" id="wtK-K8-6dC"/>
+                <constraint firstItem="nj2-nr-CKN" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="xYi-ji-HlG"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <connections>
+                <outlet property="citaGuidePage" destination="nj2-nr-CKN" id="rzl-2m-6Ii"/>
+                <outlet property="nextPage" destination="B9u-6x-Lo8" id="85Q-fG-WAt"/>
+            </connections>
+            <point key="canvasLocation" x="-37.404580152671755" y="128.87323943661971"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="startpage" width="115" height="46"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

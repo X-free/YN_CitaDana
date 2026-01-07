@@ -1,0 +1,6 @@
+framework module Pods_CitaDana {
+  umbrella header "Pods-CitaDana-umbrella.h"
+
+  export *
+  module * { export * }
+}
